@@ -22,7 +22,7 @@ wifi:
 #  # Enable fallback hotspot (captive portal) in case wifi connection fails
 #  ap:
 #    ssid: "Wemos_Switch Fallback Hotspot"
-#    password: "Oi136ZHGIzON"
+#    password: !secret ap_password
 #
 captive_portal:
 
